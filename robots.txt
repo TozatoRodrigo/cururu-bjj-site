@@ -1,0 +1,6 @@
+# Site no ar: todos os buscadores e assistentes de IA podem ler.
+# Nesta demonstração cada página leva noindex (e o cabeçalho X-Robots-Tag), para não competir com o site atual.
+User-agent: *
+Allow: /
+
+Sitemap: https://cururu-bjj-nova.vercel.app/sitemap.xml

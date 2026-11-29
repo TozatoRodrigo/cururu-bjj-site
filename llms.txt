@@ -1,0 +1,30 @@
+# Cururu BJJ
+
+> Loja on-line de estatuetas de sapo em finalizações de jiu-jitsu, impressas em 3D em plástico rígido. Envio de Maringá (PR) para todo o Brasil. Slogan: "A arte suave, em sapo."
+
+## Peças
+
+- [Mata-leão](https://cururu-bjj-nova.vercel.app/pecas/mata-leao/): O sapo de trás encaixa os dois ganchos e fecha o braço no pescoço. É um dos estrangulamentos mais conhecidos do jiu-jitsu. 77 mm de altura, 105 mm de largura, 50 g. R$ 59,90.
+- [Chave de braço](https://cururu-bjj-nova.vercel.app/pecas/chave-de-braco/): Um sapo, de cabeça para baixo, estica o braço do outro, que continua em pé. 104 mm de altura, 93 mm de largura, 53 g. R$ 59,90.
+- [Katagatame](https://cururu-bjj-nova.vercel.app/pecas/katagatame/): O sapo de cima deita o peso e aperta pescoço e braço juntos, no triângulo de braço. 51 mm de altura, 126 mm de largura, 58 g. R$ 59,90.
+- [Chave de calcanhar](https://cururu-bjj-nova.vercel.app/pecas/chave-de-calcanhar/): Um sapo prende a perna do outro e torce o calcanhar. Repare no sorriso de quem ataca. 60 mm de altura, 125 mm de largura, 59 g. R$ 59,90.
+- [Coleção completa](https://cururu-bjj-nova.vercel.app/pecas/colecao-completa/): as quatro peças por R$ 199,90 (economia de R$ 39,70), cada uma na cor que o cliente escolher.
+
+## Cores
+
+12 cores, uma por peça: mármore, verde oliva, branco, azul, roxo, marrom, preto, cinza, amarelo, laranja, verde, vermelho. Inclui as cores de faixa do jiu-jitsu: branca, azul, roxa, marrom e preta (adulto); cinza, amarela, laranja e verde (infantil).
+
+## Compra, frete e troca
+
+- O pedido é feito pelo site; o pagamento (Pix, cartão ou boleto) acontece no Mercado Pago. O WhatsApp (+55 13 98153-1000) é para dúvidas.
+- Frete fixo de R$ 20,00 por pedido, pelos Correios, com código de rastreio. O prazo depende da distância e dos Correios.
+- Retirada em mãos, sem frete, em Maringá (PR) e região.
+- 7 dias corridos para desistir da compra, com o frete da devolução pago pela loja ([trocas](https://cururu-bjj-nova.vercel.app/trocas/)).
+- A loja não vende o arquivo para imprimir, só as peças prontas.
+- As imagens do site são renderizações feitas em computador a partir do modelo.
+
+## Páginas
+
+- [Presente para quem treina jiu-jitsu](https://cururu-bjj-nova.vercel.app/presente-jiu-jitsu/)
+- [Para academias](https://cururu-bjj-nova.vercel.app/academias/): recepção, troféu de campeonato interno e brinde de graduação; pedidos em quantidade têm preço de academia.
+- [Instagram @cururubjj](https://instagram.com/cururubjj)

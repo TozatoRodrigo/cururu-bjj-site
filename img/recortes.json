@@ -1,0 +1,242 @@
+{
+ "mata-leao-marmore": {
+  "w": 720,
+  "h": 798,
+  "ratio": 0.9023
+ },
+ "mata-leao-oliva": {
+  "w": 720,
+  "h": 760,
+  "ratio": 0.9479
+ },
+ "mata-leao-branco": {
+  "w": 720,
+  "h": 760,
+  "ratio": 0.9479
+ },
+ "mata-leao-cinza": {
+  "w": 720,
+  "h": 760,
+  "ratio": 0.9479
+ },
+ "mata-leao-amarelo": {
+  "w": 720,
+  "h": 760,
+  "ratio": 0.9479
+ },
+ "mata-leao-laranja": {
+  "w": 720,
+  "h": 760,
+  "ratio": 0.9479
+ },
+ "mata-leao-verde": {
+  "w": 720,
+  "h": 760,
+  "ratio": 0.9479
+ },
+ "mata-leao-azul": {
+  "w": 720,
+  "h": 760,
+  "ratio": 0.9479
+ },
+ "mata-leao-roxo": {
+  "w": 720,
+  "h": 760,
+  "ratio": 0.9479
+ },
+ "mata-leao-marrom": {
+  "w": 720,
+  "h": 760,
+  "ratio": 0.9479
+ },
+ "mata-leao-preto": {
+  "w": 720,
+  "h": 760,
+  "ratio": 0.9479
+ },
+ "mata-leao-vermelho": {
+  "w": 720,
+  "h": 760,
+  "ratio": 0.9479
+ },
+ "chave-de-braco-marmore": {
+  "w": 720,
+  "h": 946,
+  "ratio": 0.7613
+ },
+ "chave-de-braco-oliva": {
+  "w": 720,
+  "h": 894,
+  "ratio": 0.8058
+ },
+ "chave-de-braco-branco": {
+  "w": 720,
+  "h": 894,
+  "ratio": 0.8058
+ },
+ "chave-de-braco-cinza": {
+  "w": 720,
+  "h": 894,
+  "ratio": 0.8058
+ },
+ "chave-de-braco-amarelo": {
+  "w": 720,
+  "h": 894,
+  "ratio": 0.8058
+ },
+ "chave-de-braco-laranja": {
+  "w": 720,
+  "h": 894,
+  "ratio": 0.8058
+ },
+ "chave-de-braco-verde": {
+  "w": 720,
+  "h": 894,
+  "ratio": 0.8058
+ },
+ "chave-de-braco-azul": {
+  "w": 720,
+  "h": 894,
+  "ratio": 0.8058
+ },
+ "chave-de-braco-roxo": {
+  "w": 720,
+  "h": 894,
+  "ratio": 0.8058
+ },
+ "chave-de-braco-marrom": {
+  "w": 720,
+  "h": 894,
+  "ratio": 0.8058
+ },
+ "chave-de-braco-preto": {
+  "w": 720,
+  "h": 894,
+  "ratio": 0.8058
+ },
+ "chave-de-braco-vermelho": {
+  "w": 720,
+  "h": 894,
+  "ratio": 0.8058
+ },
+ "katagatame-marmore": {
+  "w": 720,
+  "h": 406,
+  "ratio": 1.7772
+ },
+ "katagatame-oliva": {
+  "w": 720,
+  "h": 426,
+  "ratio": 1.692
+ },
+ "katagatame-branco": {
+  "w": 720,
+  "h": 426,
+  "ratio": 1.692
+ },
+ "katagatame-cinza": {
+  "w": 720,
+  "h": 426,
+  "ratio": 1.692
+ },
+ "katagatame-amarelo": {
+  "w": 720,
+  "h": 426,
+  "ratio": 1.692
+ },
+ "katagatame-laranja": {
+  "w": 720,
+  "h": 426,
+  "ratio": 1.692
+ },
+ "katagatame-verde": {
+  "w": 720,
+  "h": 426,
+  "ratio": 1.692
+ },
+ "katagatame-azul": {
+  "w": 720,
+  "h": 426,
+  "ratio": 1.692
+ },
+ "katagatame-roxo": {
+  "w": 720,
+  "h": 426,
+  "ratio": 1.692
+ },
+ "katagatame-marrom": {
+  "w": 720,
+  "h": 426,
+  "ratio": 1.692
+ },
+ "katagatame-preto": {
+  "w": 720,
+  "h": 426,
+  "ratio": 1.692
+ },
+ "katagatame-vermelho": {
+  "w": 720,
+  "h": 426,
+  "ratio": 1.692
+ },
+ "chave-de-calcanhar-marmore": {
+  "w": 720,
+  "h": 378,
+  "ratio": 1.9009
+ },
+ "chave-de-calcanhar-oliva": {
+  "w": 720,
+  "h": 404,
+  "ratio": 1.7816
+ },
+ "chave-de-calcanhar-branco": {
+  "w": 720,
+  "h": 404,
+  "ratio": 1.7816
+ },
+ "chave-de-calcanhar-cinza": {
+  "w": 720,
+  "h": 404,
+  "ratio": 1.7816
+ },
+ "chave-de-calcanhar-amarelo": {
+  "w": 720,
+  "h": 404,
+  "ratio": 1.7816
+ },
+ "chave-de-calcanhar-laranja": {
+  "w": 720,
+  "h": 404,
+  "ratio": 1.7816
+ },
+ "chave-de-calcanhar-verde": {
+  "w": 720,
+  "h": 404,
+  "ratio": 1.7816
+ },
+ "chave-de-calcanhar-azul": {
+  "w": 720,
+  "h": 404,
+  "ratio": 1.7816
+ },
+ "chave-de-calcanhar-roxo": {
+  "w": 720,
+  "h": 404,
+  "ratio": 1.7816
+ },
+ "chave-de-calcanhar-marrom": {
+  "w": 720,
+  "h": 404,
+  "ratio": 1.7816
+ },
+ "chave-de-calcanhar-preto": {
+  "w": 720,
+  "h": 404,
+  "ratio": 1.7816
+ },
+ "chave-de-calcanhar-vermelho": {
+  "w": 720,
+  "h": 404,
+  "ratio": 1.7816
+ }
+}

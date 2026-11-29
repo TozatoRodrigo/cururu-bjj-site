@@ -1,0 +1,1 @@
+unicode-range: U+3081, U+3099, U+30c8-30c9, U+30d2-30d3, U+30db-30dc, U+30eb, U+30fc, U+4eba, U+5341, U+56fa, U+5b57, U+5bfa, U+5c71, U+5e2f, U+622f, U+67d4, U+7269, U+7363, U+753b, U+7d5e, U+80a9, U+8155, U+8272, U+8766, U+87c7, U+8853, U+88f8, U+9ad8, U+9ce5

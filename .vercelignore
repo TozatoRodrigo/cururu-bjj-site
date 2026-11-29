@@ -1,0 +1,9 @@
+.env*
+.vercel/*
+!.vercel/project.json
+_src/
+._*
+.DS_Store
+img/recortes.json
+node_modules/
+LEIA-ME.md
